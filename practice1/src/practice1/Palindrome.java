@@ -12,5 +12,5 @@ public class Palindrome{
 	}else {
 		System.out.println(name + " is not Palindrome");
 	}
-	}
+	}	
 }
