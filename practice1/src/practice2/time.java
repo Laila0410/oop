@@ -69,14 +69,14 @@ public class time {
 	        newHour -= 24;
 	    }
 
-	    return new Time(newHour, newMinute, newSecond);
+	    return new time(newHour, newMinute, newSecond);
 	}
 	
 	public static void main(String[] args) {
-		Time t = new Time(23, 5, 6);
+		time t = new time(23, 5, 6);
 		System.out.println(t.toUniversal());
 		System.out.println(t.toStandard());
-		Time t2 = new Time(4, 24, 33);
+		time t2 = new time(4, 24, 33);
 		t.add(t, t2);
 		System.out.println(t.toUniversal());
 	}
