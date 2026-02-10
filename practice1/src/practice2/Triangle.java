@@ -7,8 +7,8 @@ private int width;
 		}
 		public String toString() {
 			StringBuilder sb = new StringBuilder();
-			for(int i = 1; i <= width; i++) {
-				for(int j = 1; j <= i ; j++) {
+			for(int i = 1; i <= i; i++) {
+				for(int j = 1; j <= width; j++) {
 					sb.append("[*]");
 				}
 				sb.append("\n");
