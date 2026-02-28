@@ -23,7 +23,7 @@ public class GradeBook {
 
     public double determineClassAverage() {
         if (students.isEmpty()) return 0.0;
-
+        
         int sum = 0;
         for (Student s : students) sum += s.getGrade();
         return (double) sum / students.size();
@@ -61,7 +61,7 @@ public class GradeBook {
         return new int[]{a, b, c, d, f};
     }
 
-    // Bar chart 00-09 ... 90-99, 100
+    // Bar chart с 00-09 ... до 90-99, 100
     public void outputBarChart() {
         int[] freq = new int[11]; // 0..10
         for (Student s : students) {
@@ -109,7 +109,6 @@ public class GradeBook {
         outputBarChart();
     }
 
-    @Override
     public String toString() {
         return "GradeBook{course=" + course + ", students=" + students.size() + "}";
     }

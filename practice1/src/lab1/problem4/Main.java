@@ -1,6 +1,3 @@
-
-
-
 package lab1.problem4;
 
 import practice2.Student;

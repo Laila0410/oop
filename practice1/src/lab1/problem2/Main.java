@@ -6,7 +6,7 @@ public class Main {
 
     public static void main(String[] args) {
 
-        Problem2 s1 = new Problem2(Years.FRESHMAN, "1");
+        Problem2 s1 = new Problem2(Years.FRESHMAN, "25B032051");
         Problem2 s2 = new Problem2(Years.SOPHOMORE, "24B032051");
 
         s1.printInfo();

@@ -1,21 +1,9 @@
-
-
-
-
-
-
-
-
-
-
-
-
 package lab1.problem1;
 import java.util.Scanner ;
 public class Main {
 	public static void main(String[] args) {
 	Data data = new Data(); // Analyzer create Data and call foe his method
-	//String input ="";
+	
 	Scanner scanner = new Scanner(System.in);
 		
     while(true){
@@ -25,7 +13,7 @@ public class Main {
 			if(input.equals("Q"))break;
 			try {
 				
-				double value = Double.parseDouble(input);
+				double value = Double.parseDouble(input); // try to convert it to double type
 				data.add(value); // сан жазамыз, сразу data возвращаем	
 			}catch(NumberFormatException e){
 				System.out.println("Invalid string format: "); // типа если value neither char nor number, that mean we could not return data and it is invalid 
