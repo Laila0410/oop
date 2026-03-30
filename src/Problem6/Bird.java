@@ -1,0 +1,14 @@
+package Problem6;
+
+public class Bird extends Animal{
+	public Bird(String name, int age) {
+		super(name, age);
+	}
+	@Override
+	public String getSound() {
+		return "Pchu Pchu";
+	}
+	public String toString() {
+        return "Bird{name='" + getName() + "', sound='" + getSound() + "'}";
+    }
+}
